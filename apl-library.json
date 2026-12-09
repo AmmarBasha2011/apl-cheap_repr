@@ -1,20 +1,20 @@
 {
-  "name": "cheap_repr",
-  "package": "cheap_repr",
-  "version": "1.0.0",
-  "title": "مكتبة cheap_repr — مكتبة cheap_repr للغة APL للغة APL",
-  "description": "مكتبة cheap_repr للغة APL. كلمات عربية للغة APL تلف حزمة cheap_repr.",
-  "entry": "cheap_repr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cheap_repr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cheap_repr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cheap_repr"
+ "name": "cheap_repr",
+ "package": "cheap_repr",
+ "version": "1.0.0",
+ "title": "مكتبة cheap_repr للغة APL",
+ "description": "مكتبة cheap_repr للغة APL. كلمات عربية للغة APL تلف حزمة cheap_repr.",
+ "entry": "cheap_repr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cheap_repr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cheap_repr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cheap_repr"
 }
