@@ -3,7 +3,7 @@
  "package": "cheap_repr",
  "version": "1.0.0",
  "title": "مكتبة cheap_repr للغة APL",
- "description": "مكتبة cheap_repr للغة APL. كلمات عربية للغة APL تلف حزمة cheap_repr.",
+ "description": "تمثيل نصي سريع للكائنات بأسماء عربية: تسجيل الدوال وتوليد التمثيل.",
  "entry": "cheap_repr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
